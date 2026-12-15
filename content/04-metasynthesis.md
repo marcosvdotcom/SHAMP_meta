@@ -33,7 +33,7 @@ Metasynthesis is a method of research that allows us to generate new findings fr
 ## Question formulation and chunking
 
 PICo / PICOS / SPIDER. These are frameworks for breaking a research question into searchable parts, or chunks. PICO (Population, Intervention, Comparison, Outcome) comes from clinical research. SPIDER (Sample, Phenomenon of Interest, Design, Evaluation, Research type) adapts it for qualitative and mixed-methods questions. Fill in each element for your topic, then turn each one into search terms. 
-[PICO and SPIDER LigbGuide](https://libguides.csu.edu.au/ebp/pico_and_spider)
+[PICO and SPIDER LibGuide](https://libguides.csu.edu.au/ebp/pico_and_spider)
 
 ## Frameworks for Systematic Review
 
